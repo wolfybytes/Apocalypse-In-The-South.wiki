@@ -1,5 +1,12 @@
 ![wolfybytes_a_modern_woman_with_shoulder_length_blonde_haired_an_eb8b96ca-e3d9-472d-a4d9-e2f9cb818b2e](https://github.com/wolfybytes/Apocalypse-In-The-South/assets/9107762/8b424792-c6b9-4a58-8f0d-0f21167010a0)
 
+Kitty Foster | Garou
+-------- | --------
+**Rank:** Adren | **Auspice:** X 
+**Breed:** Homid  | **Tribe:** X 
+**Deedname:** X  | **Age:** 24
+**Pronouns:** She/Her | **Permanent Renown:** X Glory, X Honor, X Wisdom 
+
 # Radio DJ and Pack Alpha
 
 Kitty didn't expect to become an alpha, but her focus on the needs of her community led her to spend time advocating for 
