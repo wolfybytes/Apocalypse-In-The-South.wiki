@@ -1,3 +1,3 @@
-The Sept of the Fox Hound has been around at varying sizes since the [Revolutionary War](https://en.wikipedia.org/wiki/American_Revolutionary_War). Rumors say that the name and origins of the caern come from Brigadier General [Francis Marion](https://en.wikipedia.org/wiki/Francis_Marion), but it is more likely that it was discovered by Garou foot soldiers and civilians who were inspired by the general's nickname "Swamp Fox."
+The Sept of the Fox Hound has been around at varying sizes since the [Revolutionary War](https://en.wikipedia.org/wiki/American_Revolutionary_War). Rumors say that the name and origins of the Sept come from Brigadier General [Francis Marion](https://en.wikipedia.org/wiki/Francis_Marion), but it is more likely that it was discovered by Garou foot soldiers and civilians who were inspired by the general's nickname "Swamp Fox."
 
 The current
