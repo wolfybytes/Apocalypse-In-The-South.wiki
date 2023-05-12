@@ -2,7 +2,7 @@
 
 TJ | Garou
 -------- | --------
-**Rank:** Fostern | **Auspice:** X 
+**Rank:** Adren | **Auspice:** Theurge 
 **Breed:** Homid  | **Tribe:** X 
 **Deedname:** X  | **Age:** 23
 **Pronouns:** He/Him | **Permanent Renown:** X Glory, X Honor, X Wisdom 
