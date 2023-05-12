@@ -2,7 +2,7 @@
 
 Deven Holcomb | Garou
 -------- | --------
-**Rank:** Athro | **Auspice:** X 
+**Rank:** Athro | **Auspice:** Ahroun 
 **Breed:** Homid  | **Tribe:** X 
 **Deedname:** X  | **Age:** 23
 **Pronouns:** He/Him | **Permanent Renown:** X Glory, X Honor, X Wisdom 
