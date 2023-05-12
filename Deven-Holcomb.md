@@ -8,4 +8,4 @@ Deven Holcomb | Garou
 **Pronouns:** He/Him | **Permanent Renown:** X Glory, X Honor, X Wisdom 
 
 # Overview
-Deven Holcomb is the Sept Leader of the [Sept of the Fox Hound](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Sept-of-the-Fox-Hound).
+Deven Holcomb is the _**Sept Leader**_ of the [Sept of the Fox Hound](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Sept-of-the-Fox-Hound).
