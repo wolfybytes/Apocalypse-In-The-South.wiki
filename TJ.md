@@ -6,3 +6,6 @@ TJ | Garou
 **Breed:** Homid  | **Tribe:** X 
 **Deedname:** X  | **Age:** 23
 **Pronouns:** He/Him | **Permanent Renown:** X Glory, X Honor, X Wisdom 
+
+# Overview
+TJ is the _**Master of the Rite**_ of the [Sept of the Fox Hound](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Sept-of-the-Fox-Hound).
