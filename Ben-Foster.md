@@ -2,8 +2,8 @@
 
 Ben Foster | Garou
 -------- | --------
-**Rank:** Fostern | **Auspice:** X 
-**Breed:** Homid  | **Tribe:** X 
+**Rank:** Fostern | **Auspice:** Galliard 
+**Breed:** Homid  | **Tribe:** Glass-Walkers
 **Deedname:** X  | **Age:** 26
 **Pronouns:** He/Him| **Permanent Renown:** X Glory, X Honor, X Wisdom 
 
