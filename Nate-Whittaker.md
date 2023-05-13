@@ -3,7 +3,7 @@
 Nate Whittaker | Garou
 -------- | --------
 **Rank:** Cub | **Auspice:** Philodox
-**Breed:** Homid  | **Tribe:** X 
+**Breed:** Homid  | **Tribe:** Bone Gnawer
 **Deedname:** X  | **Age:** 20
 **Pronouns:** He/Him | **Permanent Renown:** X Glory, X Honor, X Wisdom 
 
