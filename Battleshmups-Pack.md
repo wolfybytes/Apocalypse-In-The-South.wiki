@@ -3,4 +3,4 @@ The Battleshmups Pack is a subaltern pack of kinfolk who live in and around the 
 [Riley Manning (Alpha)](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Riley-Manning)
 [Nate Whittaker](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Nate-Whittaker)
 [Saul Whittaker](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Saul-Whittaker)
-[Chelsea Foster](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Chelsea-Foster)
+[Chelsea Frankstone](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Chelsea-Frankstone)
