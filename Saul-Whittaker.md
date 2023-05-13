@@ -5,4 +5,4 @@ Saul Whittaker | Kinfolk
 **Pronouns:** He/Him | **Age:** 19
 
 # Overview
-Saul is [Nate](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Nate-Whittaker)'s younger brother.
+Saul is [Nate](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Nate-Whittaker)'s younger brother and member of the [Battleshmups Pack](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Battleshmups-Pack).
