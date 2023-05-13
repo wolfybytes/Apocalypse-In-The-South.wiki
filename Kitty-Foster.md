@@ -2,10 +2,10 @@
 
 Kitty Foster | Garou
 -------- | --------
-**Rank:** Adren | **Auspice:** X 
-**Breed:** Homid  | **Tribe:** X 
-**Deedname:** X  | **Age:** 24
-**Pronouns:** She/Her | **Permanent Renown:** X Glory, X Honor, X Wisdom 
+**Rank:** Adren | **Auspice:** Galliard 
+**Breed:** Homid  | **Tribe:** Glass-Walker 
+**Deedname:** Sings-In-Airwaves | **Age:** 24
+**Pronouns:** She/Her | **Permanent Renown:** 4 Glory, 2 Honor, 4 Wisdom 
 
 # Radio DJ and Pack Alpha
 
