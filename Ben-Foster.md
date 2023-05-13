@@ -4,8 +4,8 @@ Ben Foster | Garou
 -------- | --------
 **Rank:** Fostern | **Auspice:** Galliard 
 **Breed:** Homid  | **Tribe:** Glass-Walkers
-**Deedname:** X  | **Age:** 26
-**Pronouns:** He/Him| **Permanent Renown:** X Glory, X Honor, X Wisdom 
+**Deedname:** Leaps-Towards-Danger | **Age:** 26
+**Pronouns:** He/Him| **Permanent Renown:** 4 Glory, 0 Honor, 2 Wisdom 
 
 # Overview
 Mate to pack alpha [Kitty Foster](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Kitty-Foster),
