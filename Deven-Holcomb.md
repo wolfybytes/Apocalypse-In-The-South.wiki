@@ -3,9 +3,9 @@
 Deven Holcomb | Garou
 -------- | --------
 **Rank:** Athro | **Auspice:** Ahroun 
-**Breed:** Homid  | **Tribe:** X 
-**Deedname:** X  | **Age:** 23
-**Pronouns:** He/Him | **Permanent Renown:** X Glory, X Honor, X Wisdom 
+**Breed:** Homid  | **Tribe:** Get of Fenris 
+**Deedname:** Machete-Fang | **Age:** 23
+**Pronouns:** He/Him | **Permanent Renown:** 9 Glory, 4 Honor, 2 Wisdom 
 
 # Overview
 Deven Holcomb is the _**Sept Leader**_ of the [Sept of the Fox Hound](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Sept-of-the-Fox-Hound).
