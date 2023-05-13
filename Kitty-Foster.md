@@ -2,7 +2,7 @@
 
 Kitty Foster | Garou
 -------- | --------
-**Rank:** Adren | **Auspice:** Galliard 
+**Rank:** Adren | **Auspice:** Ragabash
 **Breed:** Homid  | **Tribe:** Glass-Walker 
 **Deedname:** Sings-In-Airwaves | **Age:** 24
 **Pronouns:** She/Her | **Permanent Renown:** 4 Glory, 2 Honor, 4 Wisdom 
