@@ -8,4 +8,4 @@ Diedre Hallis | Garou
 **Pronouns:** She/Her | **Permanent Renown:** 1 Glory, 0 Honor, 5 Wisdom 
 
 # Overview
-Diedre Hallis, Mother of Owen Hallis, is a Bone Gnawer Garou. 
+Diedre Hallis, Mother of [Owen Hallis](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Owen-Hallis). She is a Bone Gnawer Garou. Lives in Charleston, SC.
