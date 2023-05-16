@@ -2,3 +2,11 @@
 
 
 The Sept Pack House is an old plantation house where local garou gather for moots and several packs live there together. It's an ideal place with its separation from larger human society and its closeness to the caern and wilderness.
+
+#Tenants
+Currently living in the Pack House:
+* [Deven Holcomb](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Deven-Holcomb)
+* [Andrew Perry](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Andrew-Perry)
+* [Jim Smith](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Jim-Smith)
+* [Luke Smith](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Luke-Smith)
+* [Sander Tenenbrau](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/)
