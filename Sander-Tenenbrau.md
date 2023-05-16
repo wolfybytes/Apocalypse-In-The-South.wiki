@@ -10,5 +10,8 @@ Sander Tenenbrau | Garou
 # Overview
 Originally from Atlanta, Georgia. Son of [Sasha Tenenbrau](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Sasha-Tenenbrau)
 
+# Default Introduction
+"I am Sander Tenenbrau, homid-born Cub. My mother is Madame Sasha Tenenbrau, Elder Ahroun of the Shadow Lords, deeded Tears-Their-Last-Words." (She might actually kill him if he didn't include that.)
+
 # Player Character
 Run by Zebranky.
