@@ -1,1 +1,1 @@
-Lives in the [Pack House](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Pack-House). Father of [Luke Smith](Lives in the [Pack House](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Luke-Smith).)
+Lives in the [Pack House](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Pack-House). Father of [Luke Smith](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Luke-Smith).
