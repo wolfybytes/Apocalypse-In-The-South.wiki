@@ -1,1 +1,1 @@
-Lives in the [Pack House](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Pack-House).
+Lives in the [Pack House](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Pack-House). Son of [Jim Smith](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Jim-Smith)
