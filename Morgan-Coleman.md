@@ -1,5 +1,5 @@
 
-??? | Garou
+Morgan Coleman | Garou
 -------- | --------
 **Rank:** Cub | **Auspice:** X
 **Breed:** Homid  | **Tribe:** [None] 
