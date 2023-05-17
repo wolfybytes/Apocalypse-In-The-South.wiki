@@ -1,8 +1,8 @@
 
 Morgan Coleman | Garou
 -------- | --------
-**Rank:** Cub | **Auspice:** X
-**Breed:** Homid  | **Tribe:** [None] 
+**Rank:** Cub | **Auspice:** Ahroun
+**Breed:** Homid  | **Tribe:** ~Glass Walker~ 
 **Deedname:** [None] | **Age:** X
 **Pronouns:** X | **Permanent Renown:** 0 Glory, 0 Honor, 0 Wisdom 
 
