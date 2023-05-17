@@ -1,0 +1,13 @@
+
+??? | Garou
+-------- | --------
+**Rank:** Cub | **Auspice:** X
+**Breed:** Homid  | **Tribe:** [None] 
+**Deedname:** [None] | **Age:** X
+**Pronouns:** X | **Permanent Renown:** 0 Glory, 0 Honor, 0 Wisdom 
+
+# Overview
+Former Technocrat. Worked in CDS - Cleanup Detail Services in New York until their First Change.
+
+# Player Character
+Run by Colonel Tractor.
