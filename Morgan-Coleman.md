@@ -1,3 +1,4 @@
+![OIG](https://github.com/wolfybytes/Apocalypse-In-The-South/assets/9107762/1b717f7c-c8c1-4279-8d72-9cb66a0e42a5)
 
 Morgan Coleman | Garou
 -------- | --------
