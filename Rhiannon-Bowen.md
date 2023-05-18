@@ -4,7 +4,7 @@ Rhiannon Bowen | Garou
 -------- | --------
 **Rank:** Cub | **Auspice:** Galliard
 **Breed:** Homid  | **Tribe:** [None] 
-**Deedname:** [None] | **Age:** X
+**Deedname:** [None] | **Age:** 19
 **Pronouns:** She/Her | **Permanent Renown:** 0 Glory, 0 Honor, 0 Wisdom 
 
 # Overview
