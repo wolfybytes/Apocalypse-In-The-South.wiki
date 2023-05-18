@@ -1,6 +1,8 @@
 # The Story So Far...
 
 # Session Zero, 18th May 2023
+![image](https://github.com/wolfybytes/Apocalypse-In-The-South/assets/9107762/378be7fe-06a6-41d7-bd1b-48005560f40f)
+
 One month ago...
 
 [Owen "Showers-With-Gold" Hallis](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Owen-Hallis) made his way from [Charleston](https://en.wikipedia.org/wiki/Charleston,_South_Carolina). Picked up by the [Sept of the Fox Hound](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Sept-of-the-Fox-Hound), he accepted a room at their [Pack House](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Pack-House). 
