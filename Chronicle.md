@@ -27,3 +27,18 @@ Rhiannon awakens in the The Crescent’s lounge with a very hungover Owen. While
 The gang heads to the Pack House as [Saul](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Saul-Whittaker) helps his older brother [Nate](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Nate-Whittaker) move in with former kincop Sander. The meeting is tense and guarded, but Nate does his best to fit in as Deven calls the group into the living room. There Morgan gives her unofficial packmates a jargon-laden description of their goals and training.
 
 The group filters out afterwards, joining garou outside with drinks. Pulling Rhiannon aside, [Kitty](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Kitty-Foster) explains that there currently isn’t enough room at the Pack House, but she’s more than welcome to stay with her and [Ben](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Ben-Foster) until a room is prepared for her.
+
+# Week of 21st May 2023
+
+On **Thursday the 23rd**, Owen awakens struggling to breathe. Encountering Nate in the hallway, the two of them explore the grounds, get startled by Kayla in lupus, and take a seat in the kitchen and fix themselves a drink. Deven comes lumbering in from outside and goes to his room. He looks very tired. Worried, Owen tries to talk to him but is stopped by TJ, who encourages him to talk to the sept alpha the following morning.
+
+Taking a table, chair, and drink outside, Owen summons a sultry spider spirit he is very familiar with to chat and request help. She agrees to keep an eye out and promises to return from some of her other duties soon.
+
+On **Thursday the 25th**, Sander awakens struggling to breathe and awakens Nate who's appearing to also struggle. A quick peek through the gauntlet reveals a strange, horrifying spirit: red, bloody faced with a mouth in the shape of an O. Sander's reaction nearly causes Nate to frenzy, saved by TJ who uses a gift to calm him down.
+
+Deven calls in Morgan to assemble her team. When she arrives, the group is very exhausted. 
+
+![boohag](https://github.com/wolfybytes/Apocalypse-In-The-South/assets/9107762/ed56ff51-2a30-49a2-9a34-842b2ee8917a)
+
+# Week of 28th May 2023
+Sunday morning, Owen gets up as early as he can to rob and ABC, collecting a bunch of liquor and beer.
