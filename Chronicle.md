@@ -21,7 +21,7 @@ A garou without context or knowledge of her kind wandered into the path of [Kitt
 
 Discovered by [The Crescent's](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/The-Crescent-Bar) local pack, they've convinced her to try out life with others like her. Hopefully there's still room at the [Pack House](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Pack-House) for a shifter who nearly jumped into her fur when scenting her own for the first time...
 
-# Session One, 18th May 2023
+# 18th May 2023
 Rhiannon awakens in the The Crescent’s lounge with a very hungover Owen. While they’re meeting in the back, [Morgan Coleman](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Morgan-Coleman) arrives to meet with Deven and TJ. She’s been brought in from New York to train up a new group to help protect the veil and cover up any messes made by supernaturals— especially garou.
 
 The gang heads to the Pack House as [Saul](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Saul-Whittaker) helps his older brother [Nate](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Nate-Whittaker) move in with former kincop Sander. The meeting is tense and guarded, but Nate does his best to fit in as Deven calls the group into the living room. There Morgan gives her unofficial packmates a jargon-laden description of their goals and training.
