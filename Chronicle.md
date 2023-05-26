@@ -36,7 +36,7 @@ Taking a table, chair, and drink outside, Owen summons a sultry spider spirit he
 
 On **Thursday the 25th**, Sander awakens struggling to breathe and awakens Nate who's appearing to also struggle. A quick peek through the gauntlet reveals a strange, horrifying spirit: red, bloody faced with a mouth in the shape of an O. Sander's reaction nearly causes Nate to frenzy, saved by TJ who uses a gift to calm him down.
 
-Deven calls in Morgan to assemble her team. When she arrives, the group is very exhausted. Kitty brings Rhiannon with bags of gifted clothes and is still... unconvinced. She can't conceive of why she's being given these things. She wants to know what the "catch" is.
+Deven calls in Morgan to assemble her team. When she arrives, the group is very exhausted. Kitty brings Rhiannon with bags of gifted clothes and is still... unconvinced. She can't conceive of why she's being given these things. She wants to know what the "catch" is. [link](https://discord.com/channels/1105934124969115648/1110586697600729259/1110670710046740551)
 
 Rhiannon and Owen take a detour to the caern heart, taking in its glory from the umbra. Rhiannon is enamored with it, but is still suspicious of the larger picture. Her attitude irritates TJ to the point the normally gentle garou loses his temper and moves to throw her out, only stopped by Owen's silver tongue and ragabash tendencies. TJ steps away to give the pack space and prepare the armory for them, and Rhiannon agrees to help the group fight the strange spirit but is wary of the team. 
 
@@ -45,4 +45,4 @@ Morgan explains what they're fighting is a Boo Hag, a terrifying spirit from Sou
 ![boohag](https://github.com/wolfybytes/Apocalypse-In-The-South/assets/9107762/ed56ff51-2a30-49a2-9a34-842b2ee8917a)
 
 # Week of 28th May 2023
-Sunday morning, Owen gets up as early as he can to rob and ABC, collecting a bunch of liquor and beer.
+Sunday morning, Owen gets up as early as he can to rob an ABC, collecting a bunch of liquor and beer.
