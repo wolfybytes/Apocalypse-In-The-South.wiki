@@ -46,5 +46,11 @@ Morgan explains what they're fighting is a Boo Hag, a terrifying spirit from Sou
 
 ![boohag](https://github.com/wolfybytes/Apocalypse-In-The-South/assets/9107762/ed56ff51-2a30-49a2-9a34-842b2ee8917a)
 
+It takes approximately no time for the plan to fall apart. The boo hag responds to Sander’s spirit speech. After commanding it to wait for them outside, Sander discovers that it doesn’t appear to be evil, but is simply doing what it was created to do. Disobeying Morgan’s orders, he reveals himself and communicates with it. Despite its fearsome appearance and after much deliberation, Morgan suggests they bind it to a fetish object. The choices of “be killed or be bound” are fairly unappealing to the spirit, she values her freedom. It only agrees when it hears Rhiannon speak and vow to never let her be forgotten and gives her a name: She-Who-Won’t-Forget. [](https://discord.com/channels/1105934124969115648/1111686804719026186/1111688054026014800)
+
+When the stressful ordeal is over, Nate retreats to his room. Sander joins him and they have a brief heart-to-heart about the struggle to adapt to their new forms, both speaking about their histories with their garou family members. Of the two of them, Sander shifts into his fur and begins to dose while Nate lays in bed restlessly.[](https://discord.com/channels/1105934124969115648/1105934367068524615/1113107166514122854)
+
+Getting up to stretch his legs, Nate bumps into Morgan. She awkwardly tries to find some way to comfort him and process through the days events. Eventually, the call of the outdoors outweighs everything else and Nate shifts into lupus, itching to run. Morgan chooses to stay behind this time, but not without feeling the same urge he does to go sprinting in her fur. Instead, she heads back to her hotel room to put together some sleeping pills for him. [](https://discord.com/channels/1105934124969115648/1105934367068524615/1113499906284474398)
+
 # Week of 28th May 2023
 Sunday morning, Owen gets up as early as he can to rob an ABC, collecting a bunch of liquor and beer.
