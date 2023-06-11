@@ -52,5 +52,14 @@ When the stressful ordeal is over, Nate retreats to his room. Sander joins him a
 
 Getting up to stretch his legs, Nate bumps into Morgan. She awkwardly tries to find some way to comfort him and process through the days events. Eventually, the call of the outdoors outweighs everything else and Nate shifts into lupus, itching to run. Morgan chooses to stay behind this time, but not without feeling the same urge he does to go sprinting in her fur. Instead, she heads back to her hotel room to put together some sleeping pills for him. [](https://discord.com/channels/1105934124969115648/1105934367068524615/1113499906284474398)
 
+On **Friday May 26th**,
+After leaving The Crescent, Morgan talks to Owen about her beliefs. [](https://discord.com/channels/1105934124969115648/1110586697600729259/1114750151718879302)
+Sander and the others return and discuss potential Pack Totems. The conversation ends in argument and Sander leaves for his room with Nate in tow. [](https://discord.com/channels/1105934124969115648/1110586697600729259/1116453229543301170)
+He calls some of his human friends and begins packing while Nate begs him to stay. [](https://discord.com/channels/1105934124969115648/1105934367068524615/1116549964571611198)
+
+In the early evening, Nate visits Sander’s friends [Grace](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Grace-Smith) and [Kat](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Katarina-Matinez) at a renovated hanger they would always visit together. Nate and Sander realize that Nate was the garou Sander was sent to box in, the stress causing him to experience his first change. Despite the awkwardness, Sander decides to join Nate for a run and feels some of the joys of their new form that Nate has been urging his packmates to experience [](https://discord.com/channels/1105934124969115648/1106934785001132042/1116583542915346475)
+
 # Week of 28th May 2023
-Sunday morning, Owen gets up as early as he can to rob an ABC, collecting a bunch of liquor and beer.
+Sunday morning, Owen gets up as early as he can to rob an ABC, collecting a bunch of liquor and beer. [](https://discord.com/channels/1105934124969115648/1106934785001132042/1111370323988848702)
+
+Later that day, Morgan tries out an ‘Energy Drink’ she concocted on Owen. It enhances his memory, leaving him to ruminate on things he’d rather forget. [](https://discord.com/channels/1105934124969115648/1105934367068524615/1117326228882464838)
