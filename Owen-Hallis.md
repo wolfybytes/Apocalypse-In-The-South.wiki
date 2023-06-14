@@ -15,4 +15,4 @@ During his month long training, he's led by an older ragabash named [Kitty Foste
 # Player Character
 Run by Vrynneth.
 
-![werewolf_20160427_by_kazashino_darox4y-fullview](https://github.com/wolfybytes/Apocalypse-In-The-South/assets/9107762/6ed57a37-0f1e-43cb-8631-e557b2ef7950)
+<img src="https://github.com/wolfybytes/Apocalypse-In-The-South/assets/9107762/6ed57a37-0f1e-43cb-8631-e557b2ef7950" width="600">
