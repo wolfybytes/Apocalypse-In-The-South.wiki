@@ -1,4 +1,4 @@
-![wolfybytes_a_man_with_short_curly_brown_hair_and_a_kind_face _h_e9558f3d-a088-4a68-bb76-760565878fc8](https://github.com/wolfybytes/Apocalypse-In-The-South/assets/9107762/7edfe0cb-1512-4eab-b255-7a47de15036e)
+<img src="https://github.com/wolfybytes/Apocalypse-In-The-South/assets/9107762/7edfe0cb-1512-4eab-b255-7a47de15036e" width="600">
 
 Ben Foster | Garou
 -------- | --------
