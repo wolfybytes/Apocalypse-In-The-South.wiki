@@ -1,4 +1,4 @@
-<img src=https://github.com/wolfybytes/Apocalypse-In-The-South/assets/9107762/d771a989-0959-406e-ba5a-b5a802eb79a0" width="600">
+<img src="https://github.com/wolfybytes/Apocalypse-In-The-South/assets/9107762/d771a989-0959-406e-ba5a-b5a802eb79a0" width="600">
 
 Andrew Perry | Garou
 -------- | --------
