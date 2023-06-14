@@ -1,4 +1,4 @@
-![IMG_0072](https://github.com/wolfybytes/Apocalypse-In-The-South/assets/9107762/5f8ce44a-87f0-4c94-b3a1-998f0efc0c3f)
+<img src="https://github.com/wolfybytes/Apocalypse-In-The-South/assets/9107762/5f8ce44a-87f0-4c94-b3a1-998f0efc0c3f" width="600">
 
 Owen Hallis | Garou
 -------- | --------
@@ -9,6 +9,8 @@ Owen Hallis | Garou
 
 # Overview
 Originally from Charleston, SC. Son of [Diedre Hallis](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Diedre-Hallis)
+
+During his month long training, he's led by an older ragabash named [Kitty Foster](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Kitty-Foster).
 
 # Player Character
 Run by Vrynneth.
