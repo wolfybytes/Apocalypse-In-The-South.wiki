@@ -6,7 +6,17 @@ The Sept Pack House is an old plantation house where local garou gather for moot
 #Tenants
 Currently living in the Pack House:
 * [Deven Holcomb](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Deven-Holcomb)
+* [TJ](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/TJ)
+* [Jackson Milvale](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Jackson-Milvale)
 * [Andrew Perry](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Andrew-Perry)
 * [Jim Smith](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Jim-Smith)
 * [Luke Smith](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Luke-Smith)
+* [Kayla Frankstone](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Kayla-Frankstone)
+* [Vivian Kamp](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Vivian-Kamp)
+
+Moved in as of Spring 2023
+* [Owen Hallis](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Owen-Hallis)
 * [Sander Tenenbrau](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/)
+* [Nate Whittaker](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Nate-Whittaker)
+* [Rhiannon Bowen](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Rhiannon-Bowen)
+* [Morgan Coleman](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Morgan-Coleman)
