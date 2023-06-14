@@ -10,5 +10,7 @@ Rhiannon Bowen | Garou
 # Overview
 Family in Ohio. Has been on the road for 3 years.
 
+During her month long training, she's led by an older Galliard named [Ben Foster](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Ben-Foster).
+
 # Player Character
 Run by Night Watch.
