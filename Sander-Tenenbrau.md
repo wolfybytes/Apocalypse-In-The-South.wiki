@@ -10,6 +10,8 @@ Sander Tenenbrau | Garou
 # Overview
 Originally from Atlanta, Georgia. Son of [Sasha Tenenbrau](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Sasha-Tenenbrau). Before his first change, he helped protect the veil with his two kin cop partners [Grace Smith](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Grace-Smith) and [Katarina Martinez](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Katarina-Matinez). While their relationship has somewhat changed, they remain staunch allies to their friend.
 
+During his month long training, he's led by an older theurge named [Andrew Perry](https://github.com/wolfybytes/Apocalypse-In-The-South/wiki/Andrew-Perry).
+
 # Default Introduction
 "I am Sander Tenenbrau, homid-born Cub. My mother is Madame Sasha Tenenbrau, Elder Ahroun of the Shadow Lords, deeded Tears-Their-Last-Words." (She might actually kill him if he didn't include that.)
 
