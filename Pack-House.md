@@ -1,4 +1,4 @@
-![[https://github.com/wolfybytes/Apocalypse-In-The-South/assets/9107762/d206559f-258b-4500-8442-d1ad99684b8b | width=100px]]
+<img src="https://github.com/wolfybytes/Apocalypse-In-The-South/assets/9107762/d206559f-258b-4500-8442-d1ad99684b8b" width="100">
 
 
 The Sept Pack House is an old plantation house where local garou gather for moots and several packs live there together. It's an ideal place with its separation from larger human society and its closeness to the caern and wilderness.
