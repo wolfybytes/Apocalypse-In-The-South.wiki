@@ -1,4 +1,4 @@
-![wolfybytes_a_portrait_view_photo_of_a_man_in_his_early_twenties_567faf4f-3be0-4192-95f8-b39527b8edb7](https://github.com/wolfybytes/Apocalypse-In-The-South/assets/9107762/d924ea40-04dd-4360-9664-d13d062cb814)
+<img src="https://github.com/wolfybytes/Apocalypse-In-The-South/assets/9107762/d924ea40-04dd-4360-9664-d13d062cb814" width="600">
 
 Deven Holcomb | Garou
 -------- | --------
