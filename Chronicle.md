@@ -63,3 +63,27 @@ In the early evening, Nate visits Sander’s friends [Grace](https://github.com/
 Sunday morning, Owen gets up as early as he can to rob an ABC, collecting a bunch of liquor and beer. [](https://discord.com/channels/1105934124969115648/1106934785001132042/1111370323988848702)
 
 Later that day, Morgan tries out an ‘Energy Drink’ she concocted on Owen. It enhances his memory, leaving him to ruminate on things he’d rather forget. [](https://discord.com/channels/1105934124969115648/1105934367068524615/1117326228882464838)
+
+On **Monday, May 29th**, each pack member is assigned an elder wolf to teach them their history and train them so they know everything they need in order to be an effective Cliath. Morgan is paired with Vivian, Owen with Kitty, Rhiannon with Ben, Sander with Andrew, and Nate with Jim.
+
+# Week of 11th June 2023
+The pack is brought back together on the **11th of June** to spend Sunday evening practicing their hunting skills as a pack with Kayla, Ben, Kitty, and Vivian. [](https://discord.com/channels/1105934124969115648/1105934367068524615/1123258201857593448)
+
+Morgan has some trouble but she does finally shift into lupus. [](https://discord.com/channels/1105934124969115648/1105934367068524615/1123671534117068841)
+
+Overall it's a very mixed bag. Rhiannon seems able to enjoy her other form like Nate, but doesn't feel like she's given the proper respect in the pack when Morgan names Nate her beta. Sander hates that their killing these prey creatures and like Morgan find the prospect of eating their prey revolting. [](https://discord.com/channels/1105934124969115648/1105934367068524615/1124158425295765504)
+
+On **Monday, June 12th,** Sander gets a from a friend... [](https://discord.com/channels/1105934124969115648/1105934367068524615/1126184436237602866) He meets Faith for coffee, a friend and flame who's beginning to seem like his most important remaining connection to the human world. A reminder he exists outside of... all of this. During their conversation Sander notices what appears to be a black SUV with tinted windows observing them.
+
+They retire to Faith's home and she helps the former detective unwind and be vulnerable without risk of ridicule or appearing weak to those that depend on him. [](https://discord.com/channels/1105934124969115648/1106930206389837844/1126224406809673808)
+
+While Sander is out with his friend, Morgan meets with TJ to learn more about Pack Totems. He takes her into the Pack House library to show her the collection of books they've collected over the centuries. Their library has some of the oldest and most important knowledge passed down from garou past on the entire east coast. [](https://discord.com/channels/1105934124969115648/1110586697600729259/1125981533149347870)
+
+She finds a good collection of totem spirits to think on [](https://discord.com/channels/1105934124969115648/1110586697600729259/1126638730095104141) and discovers a strange book with a black diamond scribbled on the spine. The insides are written in a strange code and she spends the week trying to learn what she can from it. [](https://discord.com/channels/1105934124969115648/1110586697600729259/1127360327441465477)
+
+Following a drawing of a place on the sept grounds she recognizes, on **Friday the 16th** Morgan rises early to investigate. In the ruins behind the axe throwing range, she discovers a lockbox under the floorboards and opens it with Owen's lockpicking expertise. Inside they find a small paper notebook written in the same code, a drawstring pouch with a strange powder that sticks to her fingers, old polaroid camera film, and an envelope with polaroids of what appear to be dead people.
+[](https://discord.com/channels/1105934124969115648/1110586697600729259/1127366507438034994)
+
+She calls the pack together later that evening to discuss the lockbox's contents. [](https://discord.com/channels/1105934124969115648/1110586697600729259/1128433671255375952) Sander's detective's intuition leads him to examine the polaroid film for date codes, determining that the murders happened no earlier than September of 1975. And the encoded message on the photographs could be the victims' names. If he can track down their names, it could be the beginning of building a cipher to decode the book and notebook... [](https://discord.com/channels/1105934124969115648/1110586697600729259/1128518102037049395)
+
+While discussing the box, Rhiannon reveals that the Boo-Hag who's been put inside her locket is able to show her the dreams of people she touches. And then she touches the polaroids and sees something. [](https://discord.com/channels/1105934124969115648/1110586697600729259/1128873734850224269)
